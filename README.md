@@ -9,6 +9,11 @@ You are fully allowed to include this mod in your projects so long as proper cre
 Alternatively, you can choose to omit the files of this mod in the download of your pack and add this mod as a dependency or link that it's a requirement on your mod's page and don't have to credit anyone but me on your pack itself.<br/>
 All I really care about is that this mod's page is noticed at least.
 
+# How to use
+Install contents to custom folder (commonly `tf2classified\custom\`)
+Add `#base "cuj_attrib_lib.txt"` to your `custom_items_game.txt`, just like you would `#base "items_game.txt"`
+The attributes from `"cuj_attrib_lib.txt"` can now be accessed from `custom_items_game.txt`, just like regular attributes can, and weapons can use the attributes from that file.
+
 # Credits
 ### VScript/Squirrel Assistance and/or code snippets
 IAmTheOneWhoStoleYourClock [[Github](https://github.com/IAmTheOneWhoStoleYourClock) | [GameBanana](https://gamebanana.com/members/4678370)] (Wearable attributes, and help with forced projectile speed)<br/>
