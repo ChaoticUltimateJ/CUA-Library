@@ -1,12 +1,14 @@
 # CUA-Library
-JCUAL or J's Chaotic Ultimate Attribute Library is a VScript Library for TF2C custom weapons.
+JCUAL or J's Chaotic Ultimate Attribute Library is a VScript Library for TF2C custom weapons.<br/>
 
-# TODO: Upload the Release version of JCUAL
+
 The latest version of JCAUL can be found [here on GameBanana](https://gamebanana.com/mods/698530)
 
 # Rules
 You are fully allowed to include this mod in your projects so long as proper credit is attributed to everyone involved.<br/>
+
 Alternatively, you can choose to omit the files of this mod in the download of your pack and add this mod as a dependency or link that it's a requirement on your mod's page and don't have to credit anyone but me on your pack itself.<br/>
+
 All I really care about is that this mod's page is noticed at least.
 
 # How to use
