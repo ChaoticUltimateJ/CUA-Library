@@ -352,7 +352,7 @@ const is_flt = "float"
 		//math stuff probably
 		//apply velocity
 		local ename = ent.GetClassname()
-		if (ename.find("sentry" > 0) return // i don't remember the full projectile class name but the sentry rocket throws an exception for some reason
+		if (ename.find("sentry") > 0) return // i don't remember the full projectile class name but the sentry rocket throws an exception for some reason
 		
 		if (ename.find("_projectile_arrow") > 0) { // arrows are weird and reset their velocity for some reason when spawned... no idea why Valve made them do this but whatever
 			ent.SetContextThink("ApplyProjectileSpeed", ApplyProjectileSpeed, 0.02)
